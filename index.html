@@ -694,23 +694,27 @@ d.addEventListener('click',function(e){if(e.target===d)d.close()});
 if(location.hash==='#privacy')op();
 })();
 </script>
-<!-- 카모두 배너 팝업 (2026-12-30까지) -->
-<div id="cmPop" style="display:none;position:fixed;inset:0;z-index:99999;background:rgba(0,0,0,.55);align-items:center;justify-content:center;padding:16px">
-  <div style="background:#fff;border-radius:14px;width:100%;max-width:340px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.3);font-family:inherit">
-    <div style="padding:18px 18px 10px;text-align:center">
-      <div style="font-size:17px;font-weight:800;color:#111;line-height:1.4">카모두 딜러전산에서도<br>카무브를 만나보세요!</div>
+<!-- 카모두 배너 팝업 (2027-01-31까지) -->
+<div id="cmPop" style="display:none;position:fixed;inset:0;z-index:99999;background:rgba(0,0,0,.6);align-items:center;justify-content:center;padding:12px">
+  <div style="background:#fff;border-radius:20px;width:100%;max-width:760px;max-height:96vh;overflow:auto;box-shadow:0 14px 40px rgba(0,0,0,.35);font-family:inherit">
+    <div style="padding:clamp(20px,4vw,36px) 24px clamp(10px,2vw,18px);text-align:center">
+      <div style="font-size:clamp(24px,5vw,36px);font-weight:800;color:#111;line-height:1.35">카모두 딜러전산에서도<br>카무브를 만나보세요!</div>
     </div>
-    <a href="tel:18008892" style="display:block;padding:0 18px"><img src="popup-carmodoo.gif" alt="탁송 사고 시 위로금 최대 100만원 지급 1800-8892" style="display:block;width:100%;height:auto;border-radius:6px"></a>
-    <div style="padding:12px 18px 16px;text-align:center;font-size:15px;color:#333;line-height:1.5">탁송 사고 시 위로금 <b style="color:#e60012">최대 100만원</b> 지급<br><a href="tel:18008892" style="color:#e60012;font-weight:800;font-size:20px;text-decoration:none">☎ 1800-8892</a></div>
+    <a href="tel:18008892" style="display:block;padding:0 24px"><img src="popup-carmodoo.gif" alt="탁송 사고 시 위로금 최대 100만원 지급 1800-8892" style="display:block;width:100%;max-width:min(440px,28vh);margin:0 auto;height:auto;border-radius:10px"></a>
+    <div style="margin:clamp(14px,3vw,24px) 24px 0;padding:clamp(14px,3vw,22px) 16px;background:#fff4e5;border:2px dashed #ff8a00;border-radius:14px;text-align:center;line-height:1.4">
+      <div style="font-size:clamp(17px,3.4vw,26px);font-weight:700;color:#333">🎉 카모두에서 만나 반가워요!</div>
+      <div style="font-size:clamp(21px,4.6vw,36px);font-weight:900;color:#e60012;margin-top:4px">누구나 첫 이용 시<br>10,000원 마일리지 더 드려요</div>
+    </div>
+    <div style="padding:clamp(14px,3vw,24px) 24px clamp(18px,3vw,28px);text-align:center;font-size:clamp(18px,3.6vw,28px);color:#333;line-height:1.5">탁송 사고 시 위로금 <b style="color:#e60012">최대 100만원</b> 지급<br><a href="tel:18008892" style="color:#e60012;font-weight:900;font-size:clamp(30px,6.4vw,44px);text-decoration:none">☎ 1800-8892</a></div>
     <div style="display:flex;border-top:1px solid #eee">
-      <button type="button" id="cmPopToday" style="flex:1;padding:13px;border:0;background:#f5f5f5;font-size:14px;color:#555;cursor:pointer">오늘 하루 안 보기</button>
-      <button type="button" id="cmPopClose" style="flex:1;padding:13px;border:0;background:#111;color:#fff;font-size:14px;font-weight:700;cursor:pointer">닫기</button>
+      <button type="button" id="cmPopToday" style="flex:1;padding:clamp(16px,3vw,24px);border:0;background:#f5f5f5;font-size:clamp(17px,3.2vw,24px);color:#555;cursor:pointer">오늘 하루 안 보기</button>
+      <button type="button" id="cmPopClose" style="flex:1;padding:clamp(16px,3vw,24px);border:0;background:#111;color:#fff;font-size:clamp(17px,3.2vw,24px);font-weight:700;cursor:pointer">닫기</button>
     </div>
   </div>
 </div>
 <script>
 (function(){
-  var END=new Date('2026-12-31T00:00:00+09:00');
+  var END=new Date('2027-02-01T00:00:00+09:00');
   if(new Date()>=END)return;
   var p=document.getElementById('cmPop'),k='cmPopHide',t=new Date().toLocaleDateString('ko-KR',{timeZone:'Asia/Seoul'});
   try{if(localStorage.getItem(k)===t)return}catch(e){}
